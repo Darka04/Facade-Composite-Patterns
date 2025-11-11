@@ -1,0 +1,14 @@
+C:\Users\user\RiderProjects\ConsoleApp5\bin\Debug\net8.0\FacadeApp.exe
+C:\Users\user\RiderProjects\ConsoleApp5\bin\Debug\net8.0\FacadeApp.deps.json
+C:\Users\user\RiderProjects\ConsoleApp5\bin\Debug\net8.0\FacadeApp.runtimeconfig.json
+C:\Users\user\RiderProjects\ConsoleApp5\bin\Debug\net8.0\FacadeApp.dll
+C:\Users\user\RiderProjects\ConsoleApp5\bin\Debug\net8.0\FacadeApp.pdb
+C:\Users\user\RiderProjects\ConsoleApp5\obj\Debug\net8.0\FacadeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\RiderProjects\ConsoleApp5\obj\Debug\net8.0\FacadeApp.AssemblyInfoInputs.cache
+C:\Users\user\RiderProjects\ConsoleApp5\obj\Debug\net8.0\FacadeApp.AssemblyInfo.cs
+C:\Users\user\RiderProjects\ConsoleApp5\obj\Debug\net8.0\FacadeApp.csproj.CoreCompileInputs.cache
+C:\Users\user\RiderProjects\ConsoleApp5\obj\Debug\net8.0\FacadeApp.dll
+C:\Users\user\RiderProjects\ConsoleApp5\obj\Debug\net8.0\refint\FacadeApp.dll
+C:\Users\user\RiderProjects\ConsoleApp5\obj\Debug\net8.0\FacadeApp.pdb
+C:\Users\user\RiderProjects\ConsoleApp5\obj\Debug\net8.0\FacadeApp.genruntimeconfig.cache
+C:\Users\user\RiderProjects\ConsoleApp5\obj\Debug\net8.0\ref\FacadeApp.dll
